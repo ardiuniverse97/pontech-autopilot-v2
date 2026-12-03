@@ -3,4 +3,4 @@ import requests
 
 # GET ACCESS TOKEN
 def get_access_token(shop_id):
-  return requests.get(config.access_token_url).json()['content'][shop_id]['access_token']
+  return requests.get(config.access_token_url).json()[shop_id]['access_token']

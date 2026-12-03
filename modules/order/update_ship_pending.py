@@ -3,8 +3,8 @@ import requests
 
 # UPDATE SHIP PENDING
 def update_ship_pending(content):
-  requests.patch(
+  requests.post(
     url=config.ship_pending_url,
-    headers={'Content-Type': 'application/json', 'X-Edit-Key': config.ship_pending_key},
+    headers={'Content-Type': 'application/json'},
     json=content
   ) 

@@ -36,7 +36,6 @@ jobs:
           AUTH_HEADERS_URL: ${{ secrets.AUTH_HEADERS_URL }}
           ACCESS_TOKEN_URL: ${{ secrets.ACCESS_TOKEN_URL }}
           SHIP_PENDING_URL: ${{ secrets.SHIP_PENDING_URL }}
-          SHIP_PENDING_KEY: ${{ secrets.SHIP_PENDING_KEY }}
           EMAIL_SENDER_URL: ${{ secrets.EMAIL_SENDER_URL }}
           # (3) SHOP DATASET
           SHOPS: ${{ secrets.SHOPS }}

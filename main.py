@@ -17,7 +17,7 @@ import time
 # RUNNING (Pontech Autopilot v2)
 if __name__ == '__main__':
   # (1) SET HEADERS & SHIP PENDING
-  headers=get_headers(); content=requests.get(config.ship_pending_url).json()['content']; ship_pending(headers=headers, content=content)
+  headers=get_headers(); content=requests.get(config.ship_pending_url).json(); ship_pending(headers=headers, content=content)
   # (2) AUTOMATE NEW ORDERS
   for shop_id in config.shops:
     access_token=get_access_token(shop_id=shop_id)
